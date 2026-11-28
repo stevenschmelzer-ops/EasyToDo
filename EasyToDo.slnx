@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/EasyToDo/">
+    <Project Path="Kapitel 1. Easy Start/EasyToDo.csproj" />
+  </Folder>
+  <Folder Name="/EasyToDo/Markdown/">
+    <File Path="README.md" />
+  </Folder>
+</Solution>
